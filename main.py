@@ -8,7 +8,7 @@ import os
 
 ENTRY = (
     "On Solana, you stream a movie and pay by the minute. "
-    "Pause it and the meter stops, so the whole night costs "
+    "Pause it and the meter freezes, so the whole night costs "
     "less than the popcorn."
 )
 
